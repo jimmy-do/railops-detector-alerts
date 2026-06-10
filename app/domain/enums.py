@@ -1,0 +1,16 @@
+from enum import StrEnum
+
+
+class DetectorEventType(StrEnum):
+    HOT_WHEEL = "HOT_WHEEL"
+    COLD_WHEEL = "COLD_WHEEL"
+    DETECTOR_HEARTBEAT = "DETECTOR_HEARTBEAT"
+    BEARING_OVERHEAT = "BEARING_OVERHEAT"
+    DRAGGING_EQUIPMENT = "DRAGGING_EQUIPMENT"
+
+
+class AlertSeverity(StrEnum):
+    LOW = "LOW"
+    MEDIUM = "MEDIUM"
+    HIGH = "HIGH"
+    CRITICAL = "CRITICAL"
